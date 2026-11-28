@@ -45,12 +45,14 @@ ul{margin:6px 0;padding-left:20px}
 .flow b{display:block;color:var(--accent)}
 #lb{position:fixed;inset:0;background:rgba(0,0,0,.85);display:none;align-items:center;justify-content:center;z-index:9;cursor:zoom-out;padding:20px}
 #lb img{max-width:100%;max-height:100%;border-radius:6px}
+.dl{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;font-weight:700;border-radius:8px;padding:10px 18px;margin:10px 0 6px}
+.dl:hover{opacity:.9}
 </style>
 </head>
 <body>
 <nav><a href="#s1">第 1 步　報到</a><a href="#s2">第 2 步　交第一支片</a><a href="#s3">第 3 步　發出去</a></nav>
 <div class="wrap">
-<p class="sub">遊牧一家 remoteFAM｜Claude Code 為你剪片｜ChatGPT 版筆記｜圖片可點開放大</p>
+<p class="sub">Claude Code 為你剪片｜ChatGPT 版筆記｜圖片可點開放大</p>
 
 <!-- ========== 第 1 步 ========== -->
 <section class="part" id="s1">
@@ -62,6 +64,13 @@ ul{margin:6px 0;padding-left:20px}
 <b>⚠️ 一定要開：完整存取權</b><br>
 剪輯師要在電腦上跑剪片工具、用瀏覽器畫影片，沒開會被擋。之後它說「沒辦法出片」，多半就是這個。<br>
 <b>有兩個地方要開：第 2 步和第 4 步，兩個都要。</b>公司電腦不能開，就換自己的電腦。
+</div>
+
+<h2>下載</h2>
+<div class="card">
+點下面按鈕開 Google 雲端硬碟，右上角按「下載」，存下 <code>remote-editor-codex.zip</code>，<b>不用解壓縮</b>。<br>
+<a class="dl" href="https://drive.google.com/file/d/1eovaEmRIOiio5g-4Kvlfy4ZnpJR3Wown/view?usp=sharing" target="_blank" rel="noopener">下載 Codex 版安裝檔</a><br>
+<span class="path">用 Safari 下載會自動解開成 <code>remote-editor-install</code> 資料夾，一樣能用。</span>
 </div>
 
 <h2>報到五步</h2>
@@ -137,6 +146,7 @@ ul{margin:6px 0;padding-left:20px}
 
 <h2>第 1 步檢查清單</h2>
 <div class="card check">
+<label><input type="checkbox">下載 remote-editor-codex.zip</label>
 <label><input type="checkbox">桌面建好 remote-editor 資料夾，zip 放進去</label>
 <label><input type="checkbox">設定 → 一般 → 權限：完整存取權限 已開</label>
 <label><input type="checkbox">建好 remote-editor 專案</label>
